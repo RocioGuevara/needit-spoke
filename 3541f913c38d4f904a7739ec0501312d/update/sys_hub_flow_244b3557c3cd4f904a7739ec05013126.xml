@@ -1,0 +1,1025 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=1451000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Close and log overdue NeedIt Tasks. Create follow up NeedIt Task for manager.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>handle_overdue_needit_tasks</internal_name>
+        <label_cache>[{"name":"subflow.needit_task","label":"Input➛NeedIt task","reference":"x_58872_needit_needit_task","reference_display":"NeedIt Task","type":"reference","base_type":"reference","usedInstances":{"6edf07cf-8fb5-42b5-bf28-d61a3e51c3a6":["record"]},"attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"654a93a6-e6f0-496a-bbc5-c5b30c2d992c","uiTypeLabel":"Reference"}},{"name":"subflow.reason","label":"Input➛Reason","type":"string","base_type":"string","usedInstances":{"6edf07cf-8fb5-42b5-bf28-d61a3e51c3a6":["work_notes"],"3c23e52c-43dd-4c1b-8e54-35d4e000b57f":["log_message"]},"attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"2749f36e-dbe6-41d3-98ce-96e2b162a554"}},{"name":"subflow.needit_task.number","label":"Input➛NeedIt task➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_58872_needit_needit_task","column_name":"number","usedInstances":{"c253f93b-9ae9-4e5b-aa52-9804bc6fad67":["description"]}},{"name":"c253f93b-9ae9-4e5b-aa52-9804bc6fad67.Record","label":"3 - Create Task➛NeedIt Task Record","reference":"x_58872_needit_needit_task","reference_display":"NeedIt Task","type":"reference","base_type":"reference","usedInstances":{"4b362e1d-49b0-4c3c-b5d6-fa155b7c9340":["follow_up_task-0"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master_snapshot>83c08a13c3018f904a7739ec05013109</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Handle Overdue NeedIt Tasks</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:33:52</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>244b3557c3cd4f904a7739ec05013126</sys_id>
+        <sys_mod_count>24</sys_mod_count>
+        <sys_name>Handle Overdue NeedIt Tasks</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="NeedIt Spoke" source="x_2051956_needit_0">3541f913c38d4f904a7739ec0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_update_name>sys_hub_flow_244b3557c3cd4f904a7739ec05013126</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:58:05</sys_updated_on>
+        <type>subflow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>afc08a13c3018f904a7739ec050131e6</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=244b3557c3cd4f904a7739ec05013126"/>
+    <sys_variable_value action="delete_multiple" query="document_key=244b3557c3cd4f904a7739ec05013126"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_244b3557c3cd4f904a7739ec05013126^id=244b3557c3cd4f904a7739ec05013126"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=244b3557c3cd4f904a7739ec05013126"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=244b3557c3cd4f904a7739ec05013126^sys_idNOT IN6c4b3557c3cd4f904a7739ec0501312a"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>244b3557c3cd4f904a7739ec05013126</id>
+        <name>Handle Overdue NeedIt Tasks</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:33:52</sys_created_on>
+        <sys_id>6c4b3557c3cd4f904a7739ec0501312a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:33:52</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=6c4b3557c3cd4f904a7739ec0501312a"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=244b3557c3cd4f904a7739ec05013126^sys_idNOT IN357b3d57c3cd4f904a7739ec05013132,f57b3d57c3cd4f904a7739ec0501312a"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=654a93a6-e6f0-496a-bbc5-c5b30c2d992c</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>x_58872_needit_needit_task</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>needit_task</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>NeedIt task</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Handle Overdue NeedIt Tasks">244b3557c3cd4f904a7739ec05013126</model>
+        <model_id>244b3557c3cd4f904a7739ec05013126</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_244b3557c3cd4f904a7739ec05013126</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="x_58872_needit_needit_task">x_58872_needit_needit_task</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:34:46</sys_created_on>
+        <sys_id>357b3d57c3cd4f904a7739ec05013132</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:34:46</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=357b3d57c3cd4f904a7739ec05013132"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=2749f36e-dbe6-41d3-98ce-96e2b162a554</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>reason</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Reason</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Handle Overdue NeedIt Tasks">244b3557c3cd4f904a7739ec05013126</model>
+        <model_id>244b3557c3cd4f904a7739ec05013126</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_244b3557c3cd4f904a7739ec05013126</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:34:46</sys_created_on>
+        <sys_id>f57b3d57c3cd4f904a7739ec0501312a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:58:02</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f57b3d57c3cd4f904a7739ec0501312a"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=244b3557c3cd4f904a7739ec05013126^sys_idNOT IN8c9b3d57c3cd4f904a7739ec05013187"/>
+    <sys_hub_flow_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=c7b97d2f-a2ff-4344-9cb7-4aeaf72c69ac</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>x_58872_needit_needit_task</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>follow_up_task</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Follow-up task</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Handle Overdue NeedIt Tasks">244b3557c3cd4f904a7739ec05013126</model>
+        <model_id>244b3557c3cd4f904a7739ec05013126</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_output_244b3557c3cd4f904a7739ec05013126</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="x_58872_needit_needit_task">x_58872_needit_needit_task</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:35:11</sys_created_on>
+        <sys_id>8c9b3d57c3cd4f904a7739ec05013187</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:35:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=8c9b3d57c3cd4f904a7739ec05013187"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=244b3557c3cd4f904a7739ec05013126"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=244b3557c3cd4f904a7739ec05013126"/>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=244b3557c3cd4f904a7739ec05013126^sys_idNOT IN934cbd9bc38d4f904a7739ec050131bb,d10cfd97c3cd4f904a7739ec05013123,d9abf197c3cd4f904a7739ec05013121"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Task">2b3a6335531003003bf1d9109ec58759</action_type>
+        <action_type_parent display_value="Create Task">3f9b1ff1531003003bf1d9109ec58775</action_type_parent>
+        <attributes/>
+        <comment>Create NeedIt Task to follow up on automatically closed tasks</comment>
+        <compiled_snapshot>2b3a6335531003003bf1d9109ec58759</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Handle Overdue NeedIt Tasks">244b3557c3cd4f904a7739ec05013126</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:38:25</sys_created_on>
+        <sys_id>934cbd9bc38d4f904a7739ec050131bb</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:59:24</sys_updated_on>
+        <ui_id>c253f93b-9ae9-4e5b-aa52-9804bc6fad67</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1W30/bMBD+VyI/V13SLm3p2wSqhMRAGog9UIic+EKtOXZmO4Wu6v++c5y0GTBWxh5AmlSpuh8+f3f+7muv1oQzMiUwHtLRcBjHwygMh/hJ84gdROEBZPFkHGekRyQtADMtNd8SS1MB6FtSUTnnfRJPJuNBIgEYt+2XS8Ukxk0p6OqyyT3F4LENLnwwW3DBNEgyvbrukZJqvMWCJtP1g9C+MAVNQWDqRQPxKdh2VXofmkmd4H0n3bPBqQ8ozRyesEfg3oJkgEByKgz0SEElo1bpFZlaXaFDA2VnUqy2GQsuLRYkLvfe8B947SR0eTlgZxn42NZMmll5d35ELT3HypmtdJOaLRTPwPiZMMhpJexh1+cTzkrLlfRHfNf+tBJVIU/9SMi2QPs06KkMgoDS9emQN23k5wt196VFOeOyHkkTFCqjYmtRazVPK+vwrElKsV4LoOEDCCiweFLQsuTyNim1WvK6IOIr+rcCjX4u1B0CMfxW9mnmmunjqGl/hv6j2n1JNXeFP2MZPLzpEbMyh4Ias+sPB5t8rxw6323TV+JH445kmpf2E16whKaFTa/ZicGzZBulO3LlHARL6mUwna0wC6Wta6K+BFuYV1iFdRYguKMmkMoGmVAGWMBlQAPLCxCrAMklQfdvHp0/di3wfBVkFF8ryJUO1BI0q5CyndLrtalSN8Z+Zx37sipS0JvNDc4JhwgsscqXXc/bTZ2T6ZzMNOI5qRhDszf3PdWBOBqOo3iYZaMoGgzGWRiGacqilE0yNgjDuE6vn7xOx0dJEKau3c7gbM8ym8fa8X+ir57oywR3jx1oBXfmliC4bJfg6dVolRcKHIsFH3iovk3Q19opcPS8AjeefSR4FONs3pEK+x+XvxbhtyK4nd/gP0hvnj9Hu/F4x687ym1HcsPHmlFXfjHx90DQEv+rh/AroIboqVICqHzIcHzPD7MGV8PuwT9j98f3RO3X/sF4K9z+HaOvfwKR5tfPYgsAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=934cbd9bc38d4f904a7739ec050131bb"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Log">5bc1bcc6531003003bf1d9109ec587d4</action_type>
+        <action_type_parent display_value="Log">0e0ae8c2531003003bf1d9109ec587c8</action_type_parent>
+        <attributes/>
+        <comment>Log NeedIt Task Closure Info</comment>
+        <compiled_snapshot>5bc1bcc6531003003bf1d9109ec587d4</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Handle Overdue NeedIt Tasks">244b3557c3cd4f904a7739ec05013126</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:37:11</sys_created_on>
+        <sys_id>d10cfd97c3cd4f904a7739ec05013123</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:59:24</sys_updated_on>
+        <ui_id>3c23e52c-43dd-4c1b-8e54-35d4e000b57f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VUXWvbMBT9K0XPjomTel3zNpIVBv2ABbqHUowsXycCWfIkOWlm8t93ZcuOm4aRQN8GfrnHR9I5V+fqpSY8IzMSpyxKGfsST6PxeIpfmkfZbTS+BRZ/vcluSEAkLQCZQq0SARsQCG2oqBzGZa6wzLgpBd09e/RHi7I1F5kGSWYvrwEpqcZ9LGgyq49+nStE0BRPn5F7r+KEMLsrHcTWijPw9b1fNu9ApTMnYxwQeLMgM8DzcyoMBKSgMqNW6V2PaKDZkxQHYM2lxd2II78Z/gfPux47Xg7oiEH7ry8T35wWzhfU0qXVFbOV9tRWrMFe1L3F0ejqUUm4Go0G3R5I3wcHrm/30Z14ZjRk/qJacrkakLeIHMiTIfm71koPqOBrz53u8eYyyGkl7PxyB9HZDiaXOJhe4ODaOWib/1RarjCNJHKZoanorkaJqpCPbc5I7/f5KP4tujg5BZXBCEDpYuZy40OUL9dq+7PLyB2XjSL/UyhGRV9RazVPK+v6WxMQUOBGSUHLEhuRlFpteLMYxRbhSmAR5kJt8VDDVzKkzFkLMdU0vEN80cDPVHNn8wG3wcX7gJidmQtqzMEsRjj5XTklrXXvIWka1Sxhmpf2Gx6wAS/Xtb8Z58n0X+MM8fvxLcAYuoLBXdW1qVLnI8QBNEru9x/fmZOcy16dM2R2aXroNZ4U7l8eg5fV5HP48iw7sAv/p708kzj+nKfn1DB/HI+LpuP/C//rX6tExUpWBwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d10cfd97c3cd4f904a7739ec05013123"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Close the NeedIt Task and update the Work Notes</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Handle Overdue NeedIt Tasks">244b3557c3cd4f904a7739ec05013126</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:35:32</sys_created_on>
+        <sys_id>d9abf197c3cd4f904a7739ec05013121</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:59:24</sys_updated_on>
+        <ui_id>6edf07cf-8fb5-42b5-bf28-d61a3e51c3a6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXW/aMBT9K8jPUZQQYJS3qQipUkeltuKl6yInvhSrjp3ZDh9D/PfdJA5EFHUg9QWNN98vn3NzDn7ZEs7IiPSABeFNOEijMIq6QdAd9sJkECVhl0UUICQekTQDrNSQKs3wvKSiKAPbrSmSuVArXwIwbmNLzftuhxWMm1zQzcwVYiRdcME0SDJ6efVITjXOtKDJaHuUOheUoAkILH1sUB2jtJu8PDOVFhlIG/MmeO86xy7TuRtjBptKOGHgEVhbkAwQyJwKAx7JqGTUKr0hI6sLDGig7EGKzb5iwaWtiWZ0bfgfvLkXlHVzQGapW8L+GLsF1eH5mFr6hJNTW+j9vhRPwdQ7YTCnhbC37Vhd8JBbrmTdYmkimm4likxO642Q/YDW9ygMgoC85Fkir2nNnxZq9diAnHBZrcRRFCqlYn+i1mqeFLaEsyUgoNpxRvOcy7c412rJq2aEkvlvAg9+qRS80/A36dO0xO3jVqk/wfi4Cs+o5iWJHzgGm3ceMRtzK6gxByq4w/h3USKpiTkKcbWFagVxpYSyOdU8t9/xqiU44DvPyT7pf6aw9OYgqNbMg/TXcX84/NaNnfBb+v+o/ikm72znuU5eZoQzYDZGeK4+/2nYzgsfYvft3s60Tjgn9L/MCcNrcoKjcfVW+JcBgu6nf7EtJVWaNy3xG0st/CyCIGK9Xyul32OpkH0dOTwKKA2j5Kn34PIBl7nmDG6NayYcBDMnyDaWgQyRW4hr8ke2ccnOzCX3j8iXeSccBNXvihz037wlr38BYqNVNEQJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d9abf197c3cd4f904a7739ec05013121"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=244b3557c3cd4f904a7739ec05013126"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=244b3557c3cd4f904a7739ec05013126^sys_idNOT IN72acb11bc3cd4f904a7739ec05013193"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">fec04a13c3018f904a7739ec050131bb</block>
+        <comment>Assign follow-up NeedIt Task record to the sublow output</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Handle Overdue NeedIt Tasks">244b3557c3cd4f904a7739ec05013126</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Assign Subflow Outputs">df4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned>follow_up_task</outputs_assigned>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:40:01</sys_created_on>
+        <sys_id>72acb11bc3cd4f904a7739ec05013193</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:58:03</sys_updated_on>
+        <ui_id>4b362e1d-49b0-4c3c-b5d6-fa155b7c9340</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/02PzQ6CMBCE36VnMAYBLTeOXg3xYgzZ/umGSklbIITw7pZIIsf9ZnZ3Ziam913vXWVK5/DVkuIxkxY+khREGa3NWPdd7cE1JCID6H4V5pkn2UnRE4spSBqnMmMxQJbE9HJMGc8ViPx8uElurFiWsCnQdRqm+3YgEP5GLaxcHz4j4rjFzpfc4xB0BdrJJWBs12w/ywAWgWm5jUJydGjaamXXnU9MIT7yPRqNbVSo8mfLF56Y9/T5AAAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=244b3557c3cd4f904a7739ec05013126"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=244b3557c3cd4f904a7739ec05013126"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>needit_task</element>
+        <help/>
+        <hint/>
+        <label>NeedIt task</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_244b3557c3cd4f904a7739ec05013126</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:34:46</sys_created_on>
+        <sys_id>0e7b3d57c3cd4f904a7739ec05013144</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt Spoke" source="x_2051956_needit_0">3541f913c38d4f904a7739ec0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:34:46</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>reason</element>
+        <help/>
+        <hint/>
+        <label>Reason</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_244b3557c3cd4f904a7739ec05013126</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:34:46</sys_created_on>
+        <sys_id>717b3d57c3cd4f904a7739ec05013130</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt Spoke" source="x_2051956_needit_0">3541f913c38d4f904a7739ec0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:34:46</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_244b3557c3cd4f904a7739ec05013126"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>follow_up_task</element>
+        <help/>
+        <hint/>
+        <label>Follow-up task</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_output_244b3557c3cd4f904a7739ec05013126</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:35:11</sys_created_on>
+        <sys_id>009bfd57c3cd4f904a7739ec050131b8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt Spoke" source="x_2051956_needit_0">3541f913c38d4f904a7739ec0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:35:11</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_244b3557c3cd4f904a7739ec05013126"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Close and log overdue NeedIt Tasks. Create follow up NeedIt Task for manager.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>handle_overdue_needit_tasks</internal_name>
+        <label_cache>[{"name":"subflow.needit_task","label":"Input➛NeedIt task","reference":"x_58872_needit_needit_task","reference_display":"NeedIt Task","type":"reference","base_type":"reference","usedInstances":{"6edf07cf-8fb5-42b5-bf28-d61a3e51c3a6":["record"]},"attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"654a93a6-e6f0-496a-bbc5-c5b30c2d992c","uiTypeLabel":"Reference"}},{"name":"subflow.reason","label":"Input➛Reason","type":"string","base_type":"string","usedInstances":{"6edf07cf-8fb5-42b5-bf28-d61a3e51c3a6":["work_notes"],"3c23e52c-43dd-4c1b-8e54-35d4e000b57f":["log_message"]},"attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"2749f36e-dbe6-41d3-98ce-96e2b162a554"}},{"name":"subflow.needit_task.number","label":"Input➛NeedIt task➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_58872_needit_needit_task","column_name":"number","usedInstances":{"c253f93b-9ae9-4e5b-aa52-9804bc6fad67":["description"]}},{"name":"c253f93b-9ae9-4e5b-aa52-9804bc6fad67.Record","label":"3 - Create Task➛NeedIt Task Record","reference":"x_58872_needit_needit_task","reference_display":"NeedIt Task","type":"reference","base_type":"reference","usedInstances":{"4b362e1d-49b0-4c3c-b5d6-fa155b7c9340":["follow_up_task-0"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master>true</master>
+        <name>Handle Overdue NeedIt Tasks</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Handle Overdue NeedIt Tasks">244b3557c3cd4f904a7739ec05013126</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:58:04</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>83c08a13c3018f904a7739ec05013109</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:58:04</sys_updated_on>
+        <type>subflow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=83c08a13c3018f904a7739ec05013109"/>
+    <sys_variable_value action="delete_multiple" query="document_key=83c08a13c3018f904a7739ec05013109"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_83c08a13c3018f904a7739ec05013109^id=83c08a13c3018f904a7739ec05013109"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=83c08a13c3018f904a7739ec05013109"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=83c08a13c3018f904a7739ec05013109^sys_idNOT IN8bc08a13c3018f904a7739ec05013116"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>83c08a13c3018f904a7739ec05013109</id>
+        <name>Handle Overdue NeedIt Tasks</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:58:04</sys_created_on>
+        <sys_id>8bc08a13c3018f904a7739ec05013116</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:58:04</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=8bc08a13c3018f904a7739ec05013116"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=83c08a13c3018f904a7739ec05013109^sys_idNOT IN03c08a13c3018f904a7739ec05013118,9bc08a13c3018f904a7739ec0501313d"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=654a93a6-e6f0-496a-bbc5-c5b30c2d992c</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>x_58872_needit_needit_task</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>needit_task</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>NeedIt task</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Handle Overdue NeedIt Tasks">83c08a13c3018f904a7739ec05013109</model>
+        <model_id>83c08a13c3018f904a7739ec05013109</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_83c08a13c3018f904a7739ec05013109</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="x_58872_needit_needit_task">x_58872_needit_needit_task</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:58:04</sys_created_on>
+        <sys_id>03c08a13c3018f904a7739ec05013118</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:58:04</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=03c08a13c3018f904a7739ec05013118"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=2749f36e-dbe6-41d3-98ce-96e2b162a554</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>reason</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Reason</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Handle Overdue NeedIt Tasks">83c08a13c3018f904a7739ec05013109</model>
+        <model_id>83c08a13c3018f904a7739ec05013109</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_83c08a13c3018f904a7739ec05013109</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:58:04</sys_created_on>
+        <sys_id>9bc08a13c3018f904a7739ec0501313d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:58:04</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=9bc08a13c3018f904a7739ec0501313d"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=83c08a13c3018f904a7739ec05013109^sys_idNOT INdfc08a13c3018f904a7739ec05013158"/>
+    <sys_hub_flow_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=c7b97d2f-a2ff-4344-9cb7-4aeaf72c69ac</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>x_58872_needit_needit_task</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>follow_up_task</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Follow-up task</label>
+        <mandatory>false</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Handle Overdue NeedIt Tasks">83c08a13c3018f904a7739ec05013109</model>
+        <model_id>83c08a13c3018f904a7739ec05013109</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_output_83c08a13c3018f904a7739ec05013109</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="x_58872_needit_needit_task">x_58872_needit_needit_task</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:58:04</sys_created_on>
+        <sys_id>dfc08a13c3018f904a7739ec05013158</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:58:04</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=dfc08a13c3018f904a7739ec05013158"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=83c08a13c3018f904a7739ec05013109"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=83c08a13c3018f904a7739ec05013109"/>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=83c08a13c3018f904a7739ec05013109^sys_idNOT IN13c08a13c3018f904a7739ec05013174,97c08a13c3018f904a7739ec05013171,9bc08a13c3018f904a7739ec05013172"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Task">2b3a6335531003003bf1d9109ec58759</action_type>
+        <action_type_parent display_value="Create Task">3f9b1ff1531003003bf1d9109ec58775</action_type_parent>
+        <attributes/>
+        <comment>Create NeedIt Task to follow up on automatically closed tasks</comment>
+        <compiled_snapshot>2b3a6335531003003bf1d9109ec58759</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Handle Overdue NeedIt Tasks">83c08a13c3018f904a7739ec05013109</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:58:04</sys_created_on>
+        <sys_id>13c08a13c3018f904a7739ec05013174</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:58:04</sys_updated_on>
+        <ui_id>c253f93b-9ae9-4e5b-aa52-9804bc6fad67</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1W30/bMBD+VyI/V13SLm3p2wSqhMRAGog9UIic+EKtOXZmO4Wu6v++c5y0GTBWxh5AmlSpuh8+f3f+7muv1oQzMiUwHtLRcBjHwygMh/hJ84gdROEBZPFkHGekRyQtADMtNd8SS1MB6FtSUTnnfRJPJuNBIgEYt+2XS8Ukxk0p6OqyyT3F4LENLnwwW3DBNEgyvbrukZJqvMWCJtP1g9C+MAVNQWDqRQPxKdh2VXofmkmd4H0n3bPBqQ8ozRyesEfg3oJkgEByKgz0SEElo1bpFZlaXaFDA2VnUqy2GQsuLRYkLvfe8B947SR0eTlgZxn42NZMmll5d35ELT3HypmtdJOaLRTPwPiZMMhpJexh1+cTzkrLlfRHfNf+tBJVIU/9SMi2QPs06KkMgoDS9emQN23k5wt196VFOeOyHkkTFCqjYmtRazVPK+vwrElKsV4LoOEDCCiweFLQsuTyNim1WvK6IOIr+rcCjX4u1B0CMfxW9mnmmunjqGl/hv6j2n1JNXeFP2MZPLzpEbMyh4Ias+sPB5t8rxw6323TV+JH445kmpf2E16whKaFTa/ZicGzZBulO3LlHARL6mUwna0wC6Wta6K+BFuYV1iFdRYguKMmkMoGmVAGWMBlQAPLCxCrAMklQfdvHp0/di3wfBVkFF8ryJUO1BI0q5CyndLrtalSN8Z+Zx37sipS0JvNDc4JhwgsscqXXc/bTZ2T6ZzMNOI5qRhDszf3PdWBOBqOo3iYZaMoGgzGWRiGacqilE0yNgjDuE6vn7xOx0dJEKau3c7gbM8ym8fa8X+ir57oywR3jx1oBXfmliC4bJfg6dVolRcKHIsFH3iovk3Q19opcPS8AjeefSR4FONs3pEK+x+XvxbhtyK4nd/gP0hvnj9Hu/F4x687ym1HcsPHmlFXfjHx90DQEv+rh/AroIboqVICqHzIcHzPD7MGV8PuwT9j98f3RO3X/sF4K9z+HaOvfwKR5tfPYgsAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=13c08a13c3018f904a7739ec05013174"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Close the NeedIt Task and update the Work Notes</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Handle Overdue NeedIt Tasks">83c08a13c3018f904a7739ec05013109</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:58:04</sys_created_on>
+        <sys_id>97c08a13c3018f904a7739ec05013171</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:58:04</sys_updated_on>
+        <ui_id>6edf07cf-8fb5-42b5-bf28-d61a3e51c3a6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXW/aMBT9K8jPUZQQYJS3qQipUkeltuKl6yInvhSrjp3ZDh9D/PfdJA5EFHUg9QWNN98vn3NzDn7ZEs7IiPSABeFNOEijMIq6QdAd9sJkECVhl0UUICQekTQDrNSQKs3wvKSiKAPbrSmSuVArXwIwbmNLzftuhxWMm1zQzcwVYiRdcME0SDJ6efVITjXOtKDJaHuUOheUoAkILH1sUB2jtJu8PDOVFhlIG/MmeO86xy7TuRtjBptKOGHgEVhbkAwQyJwKAx7JqGTUKr0hI6sLDGig7EGKzb5iwaWtiWZ0bfgfvLkXlHVzQGapW8L+GLsF1eH5mFr6hJNTW+j9vhRPwdQ7YTCnhbC37Vhd8JBbrmTdYmkimm4likxO642Q/YDW9ygMgoC85Fkir2nNnxZq9diAnHBZrcRRFCqlYn+i1mqeFLaEsyUgoNpxRvOcy7c412rJq2aEkvlvAg9+qRS80/A36dO0xO3jVqk/wfi4Cs+o5iWJHzgGm3ceMRtzK6gxByq4w/h3USKpiTkKcbWFagVxpYSyOdU8t9/xqiU44DvPyT7pf6aw9OYgqNbMg/TXcX84/NaNnfBb+v+o/ikm72znuU5eZoQzYDZGeK4+/2nYzgsfYvft3s60Tjgn9L/MCcNrcoKjcfVW+JcBgu6nf7EtJVWaNy3xG0st/CyCIGK9Xyul32OpkH0dOTwKKA2j5Kn34PIBl7nmDG6NayYcBDMnyDaWgQyRW4hr8ke2ccnOzCX3j8iXeSccBNXvihz037wlr38BYqNVNEQJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=97c08a13c3018f904a7739ec05013171"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Log">5bc1bcc6531003003bf1d9109ec587d4</action_type>
+        <action_type_parent display_value="Log">0e0ae8c2531003003bf1d9109ec587c8</action_type_parent>
+        <attributes/>
+        <comment>Log NeedIt Task Closure Info</comment>
+        <compiled_snapshot>5bc1bcc6531003003bf1d9109ec587d4</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Handle Overdue NeedIt Tasks">83c08a13c3018f904a7739ec05013109</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:58:04</sys_created_on>
+        <sys_id>9bc08a13c3018f904a7739ec05013172</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:58:04</sys_updated_on>
+        <ui_id>3c23e52c-43dd-4c1b-8e54-35d4e000b57f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VUXWvbMBT9K0XPjomTel3zNpIVBv2ABbqHUowsXycCWfIkOWlm8t93ZcuOm4aRQN8GfrnHR9I5V+fqpSY8IzMSpyxKGfsST6PxeIpfmkfZbTS+BRZ/vcluSEAkLQCZQq0SARsQCG2oqBzGZa6wzLgpBd09e/RHi7I1F5kGSWYvrwEpqcZ9LGgyq49+nStE0BRPn5F7r+KEMLsrHcTWijPw9b1fNu9ApTMnYxwQeLMgM8DzcyoMBKSgMqNW6V2PaKDZkxQHYM2lxd2II78Z/gfPux47Xg7oiEH7ry8T35wWzhfU0qXVFbOV9tRWrMFe1L3F0ejqUUm4Go0G3R5I3wcHrm/30Z14ZjRk/qJacrkakLeIHMiTIfm71koPqOBrz53u8eYyyGkl7PxyB9HZDiaXOJhe4ODaOWib/1RarjCNJHKZoanorkaJqpCPbc5I7/f5KP4tujg5BZXBCEDpYuZy40OUL9dq+7PLyB2XjSL/UyhGRV9RazVPK+v6WxMQUOBGSUHLEhuRlFpteLMYxRbhSmAR5kJt8VDDVzKkzFkLMdU0vEN80cDPVHNn8wG3wcX7gJidmQtqzMEsRjj5XTklrXXvIWka1Sxhmpf2Gx6wAS/Xtb8Z58n0X+MM8fvxLcAYuoLBXdW1qVLnI8QBNEru9x/fmZOcy16dM2R2aXroNZ4U7l8eg5fV5HP48iw7sAv/p708kzj+nKfn1DB/HI+LpuP/C//rX6tExUpWBwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=9bc08a13c3018f904a7739ec05013172"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=83c08a13c3018f904a7739ec05013109"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=83c08a13c3018f904a7739ec05013109^sys_idNOT IN57c08a13c3018f904a7739ec0501316f"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">fec04a13c3018f904a7739ec050131bb</block>
+        <comment>Assign follow-up NeedIt Task record to the sublow output</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Handle Overdue NeedIt Tasks">83c08a13c3018f904a7739ec05013109</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Assign Subflow Outputs">df4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned>follow_up_task</outputs_assigned>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:58:04</sys_created_on>
+        <sys_id>57c08a13c3018f904a7739ec0501316f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:58:04</sys_updated_on>
+        <ui_id>4b362e1d-49b0-4c3c-b5d6-fa155b7c9340</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/4VTXWvjMBD8K0XPdkhtJ47zVloCgV4Lba4vx2HW0qoRlSVXH2lzIf/9pNiXGK7HPdkeze7OzFoHor3rvLMbfWOteFVk+eNAFLRIloRrKfVH7bvagX0jCdmB9PHgcKDZLOdV3qQVYJUWOGtSgFmWVotp0dA5BzYvJ09ItWHHY6hkwnYS9i9Dg4DQrZDMYBz4MyEdmDDToSHLAxEqvCiQ90K9fUUWLKALWjU5m5U0p6zg1bSAsswrpNPZ9Dq/XpShSkKDMlBXJx+p764GH//y5/ZdxA1yDMMoDtD90OdphAdjUex1QvDToWIYNHGQFhPSgmLgtNmfEYPAHpW8ANtgsXfWwqcVv8LUPEtGg5fks54tFmVWK0Qm3J/HIPRMrIdgQ8FDYKzd1aZn8Dtw8OyMp86bc+RaULR9iAw5eOlux1hPeOyc0KovcdDI/6qhWvpWPfShknPr0bK9DUqxizlF40MK/HmrP86hroQ6RTocSk1BjqgIhm5XAmVcvvJtE7gJAeeMaLyLDg7Ei83fG+zBr3aIEtugp26h64R6rTujd+KkIVhqJ68yfEx4/EUYxrsxARqTmYTtwmQV8LsT/AJGxJi+hTYnUV58V+Ld4zpKpWVTlSzjKWScp0VeFGlFmzItAIGXGZ1XQMkxIXZvbyVYe4kxmKjffQyhD3WIr+53E0uoEZ27CaJ2OCR1jNdDxQvdb3Q3aDsvnQobLGwith7x2D7cCUHH0Ic2b9H8BTv+BjP5T0MuBAAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=83c08a13c3018f904a7739ec05013109"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=83c08a13c3018f904a7739ec05013109"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>needit_task</element>
+        <help/>
+        <hint/>
+        <label>NeedIt task</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_83c08a13c3018f904a7739ec05013109</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:58:04</sys_created_on>
+        <sys_id>5bc08a13c3018f904a7739ec0501312c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt Spoke" source="x_2051956_needit_0">3541f913c38d4f904a7739ec0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:58:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>reason</element>
+        <help/>
+        <hint/>
+        <label>Reason</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_83c08a13c3018f904a7739ec05013109</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:58:04</sys_created_on>
+        <sys_id>9fc08a13c3018f904a7739ec05013144</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt Spoke" source="x_2051956_needit_0">3541f913c38d4f904a7739ec0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:58:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_83c08a13c3018f904a7739ec05013109"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>follow_up_task</element>
+        <help/>
+        <hint/>
+        <label>Follow-up task</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_output_83c08a13c3018f904a7739ec05013109</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:58:04</sys_created_on>
+        <sys_id>1fc08a13c3018f904a7739ec05013165</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt Spoke" source="x_2051956_needit_0">3541f913c38d4f904a7739ec0501312d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Spoke">3541f913c38d4f904a7739ec0501312d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:58:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_83c08a13c3018f904a7739ec05013109"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>244b3557c3cd4f904a7739ec05013126</sys_id>
+        <latest_snapshot>83c08a13c3018f904a7739ec05013109</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch1-03-23-2026_03-31-2026_1137.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=244b3557c3cd4f904a7739ec05013126"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=244b3557c3cd4f904a7739ec05013126^sys_idNOT IN9fc08a13c3018f904a7739ec05013197"/>
+    <sys_flow_subflow_plan action="INSERT_OR_UPDATE">
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_subflow_plan","id":"9fc08a13c3018f904a7739ec05013197","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id display_value="Handle Overdue NeedIt Tasks">244b3557c3cd4f904a7739ec05013126</plan_id>
+        <snapshot>f6114653c3018f904a7739ec050131c6</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-29 17:58:05</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9fc08a13c3018f904a7739ec05013197</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-29 17:58:05</sys_updated_on>
+    </sys_flow_subflow_plan>
+</record_update>
